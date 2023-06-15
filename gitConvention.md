@@ -1,3 +1,13 @@
+### gitmessage 설정하기
+``` vim
+touch ~/.gitmessage.txt
+```
+### 텍스트 에디터 진입하기
+```
+vim ~/.gitmessage.txt
+```
+
+### 커밋 메세지 템플릿 작성 후 저장하기
 ``` vim
 ### 제목
 # 커밋 타입: 작업내용 (제목과 본문은 한 줄 띄워주세요)
@@ -30,4 +40,14 @@
 #     제목과 본문을 한 줄 띄워 분리하기
 #     본문에 여러줄의 메시지를 작성할 땐 "-"로 구분했나요?
 # ------------------
+```
+
+글로벌 설정 저장하기
+```
+git config --global commit.template ~/.gitmessage.txt
+```
+글로벌 설정을 지우고싶을때
+```
+git config --list
+git config --global --unset commit.template
 ```
