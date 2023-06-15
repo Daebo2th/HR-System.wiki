@@ -1,2 +1,2 @@
 ### 컨벤션
-* [깃 컨벤션](gitConvention)
+* [깃 커밋 컨벤션](gitCommitConvention)
